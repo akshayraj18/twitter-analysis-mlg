@@ -1,0 +1,27 @@
+name: twitter-bot-gnn
+channels:
+  - pyg
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pytorch>=2.2
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.1    # comment this out if have GPU
+  - pyg                  
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - tqdm
+  - jupyterlab
+  - ipywidgets
+  - pip
+  - pip:
+      - wandb
+      - torchinfo
+#      - torch-geometric-temporal
